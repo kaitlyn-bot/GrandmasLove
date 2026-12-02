@@ -1624,3 +1624,9 @@ a:hover > .btn-icon, button:hover > .btn-icon { transform: translateX(3px); }
   .way-row .arrow-link { align-self: flex-start; }
 }
 .social-row { list-style: none; }
+
+/* About hero photo: frame Theresa and the kids (lower part of the photo), not the wall */
+.about-hero-bg { object-position: center 90%; }
+@media (max-width: 640px) {
+  .about-hero-bg { object-position: 20% 90%; } /* narrow crop: keep Theresa (left) and the kids in view */
+}
