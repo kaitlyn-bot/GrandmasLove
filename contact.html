@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Grandma's Love, Inc.</title>
+  <meta name="description" content="Contact Grandma's Love, Inc. by email or phone about donations, volunteering, sponsoring a book machine or partnerships.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..700,100,0&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header boxed-l">
+    <div class="header-bar flex-row flex-align-center flex-justify-between gap-24">
+      <a class="brand" href="index.html" aria-label="Grandma's Love, Inc. home">
+        <img src="images/logo.png" alt="Grandma's Love, Inc." width="1206" height="993">
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open menu">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="programs.html">Programs</a></li>
+          <li><a class="nav-link" href="book-vending-machines.html">Book machines</a></li>
+          <li><a class="nav-link" href="community-of-love.html">Community</a></li>
+          <li><a class="nav-link" href="events.html">Events</a></li>
+          <li><a class="nav-link" href="get-involved.html">Get involved</a></li>
+          <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+          <li class="nav-cta"><a class="btn-solid" href="donate.html">Donate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="contact-section bg-light-1 boxed-l pad-tb-96">
+      <div class="contact-grid">
+        <div class="contact-info flex-column gap-32">
+          <div class="flex-column gap-20">
+            <p class="sub-title subtitle-on-light rise">Contact</p>
+            <h1 class="title-2 heading-on-light rise rise-2">We'd love to hear from you.</h1>
+            <p class="body-l body-on-light rise rise-3">Questions, donations, volunteering or a partnership idea. Email is the best way to reach us, and we'll get back to you as soon as we can.</p>
+          </div>
+          <ul class="contact-list flex-column gap-16" role="list">
+            <li class="contact-row card pad-20 flex-row flex-align-center gap-16">
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+              <span class="flex-column gap-4"><span class="body-s detail-on-light">Email</span><a class="text-link link-on-light" href="mailto:info@grandmaslovinc.org">info@grandmaslovinc.org</a></span>
+            </li>
+            <li class="contact-row card pad-20 flex-row flex-align-center gap-16">
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+              <span class="flex-column gap-4"><span class="body-s detail-on-light">Phone</span><a class="text-link link-on-light" href="tel:+13474322408">347-432-2408</a></span>
+            </li>
+            <li class="contact-row card pad-20 flex-row flex-align-center gap-16">
+              <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg></span>
+              <span class="flex-column gap-4"><span class="body-s detail-on-light">Where we work</span><span class="body-m heading-on-light">Bay Ridge, Sunset Park, Coney Island and Bensonhurst, Brooklyn</span></span>
+            </li>
+          </ul>
+          <div class="flex-column gap-12">
+            <p class="body-s detail-on-light">Follow along</p>
+            <ul class="social-row flex-row gap-12" role="list">
+              <li><a class="btn-outline" href="https://www.instagram.com/grandmasloveinc/">Instagram</a></li>
+              <li><a class="btn-outline" href="https://www.facebook.com/grandmasloveinc/">Facebook</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <form class="form-card card shadow-l pad-32 flex-column gap-20" action="#" aria-labelledby="c-title">
+          <h2 id="c-title" class="title-5 heading-on-light">Send us a message</h2>
+          <div class="form-field flex-column gap-8"><label class="body-s heading-on-light field-name" for="c-name">Name</label><input class="input" id="c-name" name="name" autocomplete="name" required></div>
+          <div class="form-field flex-column gap-8"><label class="body-s heading-on-light field-name" for="c-email">Email</label><input class="input" type="email" id="c-email" name="email" autocomplete="email" required></div>
+          <div class="form-field flex-column gap-8"><label class="body-s heading-on-light field-name" for="c-topic">What's this about?</label>
+            <select class="input" id="c-topic" name="topic"><option value="general">A general question</option><option value="items">Donating food, books or clothing</option><option value="volunteer">Volunteering</option><option value="sponsor">Sponsoring a book machine</option><option value="partner">A partnership</option><option value="event">An event</option></select></div>
+          <div class="form-field flex-column gap-8"><label class="body-s heading-on-light field-name" for="c-msg">Message</label><textarea class="input input-area" id="c-msg" name="message" rows="5" required></textarea></div>
+          <button class="btn-solid btn-full" type="submit">Send message <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================== QUICK ANSWERS ==================== -->
+    <section class="faq bg-light-2 boxed-l pad-tb-128">
+      <div class="faq-grid">
+        <div class="faq-head flex-column gap-16">
+          <p class="sub-title subtitle-on-light">Quick answers</p>
+          <h2 class="title-3 heading-on-light">Before you write</h2>
+          <p class="body-m body-on-light">A few things people often ask us.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" name="cfaq" open>
+            <summary class="faq-question title-6 heading-on-light">How do families receive food?</summary>
+            <p class="faq-answer body-m body-on-light">Our ongoing food programs run through participating schools, which help identify families in need. If you're a parent, the best first step is to talk with your child's school.</p>
+          </details>
+          <details class="faq-item" name="cfaq">
+            <summary class="faq-question title-6 heading-on-light">Which neighborhoods do you serve?</summary>
+            <p class="faq-answer body-m body-on-light">Our food programs focus on Sunset Park, Coney Island and Bay Ridge, with emergency help in Bensonhurst. Our book machines reach schools and hospitals across New York City.</p>
+          </details>
+          <details class="faq-item" name="cfaq">
+            <summary class="faq-question title-6 heading-on-light">Can I drop off donations?</summary>
+            <p class="faq-answer body-m body-on-light">Yes, but please email us first. Needs change through the year, and we'll let you know what's most helpful and where to bring it.</p>
+          </details>
+          <details class="faq-item" name="cfaq">
+            <summary class="faq-question title-6 heading-on-light">Can my business partner with you?</summary>
+            <p class="faq-answer body-m body-on-light">Absolutely. We welcome partnerships that support food assistance, literacy and essential resources. Choose &quot;A partnership&quot; in the form above.</p>
+          </details>
+          <details class="faq-item" name="cfaq">
+            <summary class="faq-question title-6 heading-on-light">Are donations tax-deductible?</summary>
+            <p class="faq-answer body-m body-on-light">Grandma's Love, Inc. is a registered 501(c)(3) nonprofit. Donations may be tax-deductible to the extent permitted by law.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer bg-dark-1 body-on-dark">
+    <div class="footer-cta boxed-l pad-tb-80">
+      <div class="footer-cta-inner flex-row flex-wrap flex-align-center flex-justify-between gap-32">
+        <h2 class="title-3 heading-on-dark footer-cta-title">Be the reason a kid has breakfast on Saturday.</h2>
+        <a class="btn-solid" href="donate.html">
+          Make a donation
+          <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-main boxed-l pad-tb-64">
+      <div class="footer-grid">
+        <div class="footer-about flex-column gap-24">
+          <a class="footer-logo" href="index.html" aria-label="Grandma's Love, Inc. home">
+            <img src="images/logo.png" alt="Grandma's Love, Inc." width="1206" height="993" loading="lazy">
+          </a>
+          <p class="body-m body-on-dark">Food, books and a little extra love for Brooklyn kids and their families. Founded in Bay Ridge in 2015.</p>
+          <ul class="footer-contact flex-column gap-8" role="list">
+            <li><a class="text-link link-on-dark" href="mailto:info@grandmaslovinc.org">info@grandmaslovinc.org</a></li>
+            <li><a class="text-link link-on-dark" href="tel:+13474322408">347-432-2408</a></li>
+          </ul>
+          <ul class="social-list flex-row gap-12" role="list">
+            <li>
+              <a class="social-link" href="https://www.instagram.com/grandmasloveinc/" aria-label="Grandma's Love, Inc. on Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="https://www.facebook.com/grandmasloveinc/" aria-label="Grandma's Love, Inc. on Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V11H7v4h3v6h4v-6h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-news flex-column gap-20">
+          <h2 class="title-5 heading-on-dark">Stories from our schools, in your inbox</h2>
+          <p class="body-m body-on-dark">A short note now and then with updates from food days, new book machines, upcoming events and moments when we need extra hands.</p>
+          <form class="news-form" action="#">
+            <label class="sr-only" for="news-email">Email address</label>
+            <input class="news-input" type="email" id="news-email" name="email" placeholder="Your email address" autocomplete="email" required>
+            <button class="btn-solid" type="submit">Sign me up</button>
+          </form>
+          <nav class="footer-nav" aria-label="Footer">
+            <ul class="flex-row flex-wrap gap-20" role="list">
+              <li><a class="text-link link-on-dark" href="index.html">Home</a></li>
+              <li><a class="text-link link-on-dark" href="about.html">About</a></li>
+              <li><a class="text-link link-on-dark" href="programs.html">Programs</a></li>
+              <li><a class="text-link link-on-dark" href="book-vending-machines.html">Book machines</a></li>
+              <li><a class="text-link link-on-dark" href="community-of-love.html">Community</a></li>
+              <li><a class="text-link link-on-dark" href="events.html">Events</a></li>
+              <li><a class="text-link link-on-dark" href="get-involved.html">Get involved</a></li>
+              <li><a class="text-link link-on-dark" href="donate.html">Donate</a></li>
+              <li><a class="text-link link-on-dark" href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom boxed-l pad-tb-24">
+      <div class="flex-row flex-wrap flex-justify-between gap-12">
+        <p class="body-s detail-on-dark">&copy; 2026 Grandma's Love, Inc. A registered 501(c)(3) nonprofit in Brooklyn, New York.</p>
+        <a class="body-s text-link link-on-dark" href="#">Privacy policy</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
