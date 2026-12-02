@@ -49,8 +49,7 @@
       <img class="hero-bg" src="images/events-hero.jpg" width="2400" height="1200" alt="Families and children gather around long, colorful tables at a Grandma's Love reading event." style="object-position: center 45%;">
       <div class="page-hero-content flex-column gap-20">
         <p class="hero-eyebrow badge-3 rise">Events</p>
-        <h1 class="title-2 heading-on-dark rise rise-2">Come for the books, stay for the people.</h1>
-        <p class="hero-lead body-l body-on-dark rise rise-3">Reading parties, food days, drives and fundraisers. Here's what's coming up and what we've been up to.</p>
+        <h1 class="title-2 heading-on-dark rise rise-2">Upcoming and recent events.</h1>
       </div>
     </section>
 
@@ -58,10 +57,9 @@
     <section class="bg-light-1 boxed-l pad-tb-128 flex-column gap-40">
       <div class="split-head">
         <div class="flex-column gap-16">
-          <p class="sub-title subtitle-on-light">Upcoming</p>
+          <p class="sub-title subtitle-on-light">Upcoming events</p>
           <h2 class="title-3 heading-on-light">Our year at a glance.</h2>
         </div>
-        <p class="body-l body-on-light">Dates are shared here, in our newsletter and on Instagram as each event is confirmed. Want first dibs on volunteer spots? Join the list below.</p>
       </div>
       <ul class="season-grid" role="list">
         <li class="season-card card pad-24 flex-column gap-12">
@@ -84,23 +82,14 @@
           <h3 class="title-6 heading-on-light">Reading events</h3>
           <p class="body-m body-on-light">Story parties and book giveaways, like our Madeline reading party.</p>
         </li>
-        <li class="season-card card pad-24 flex-column gap-12">
-          <span class="season-month badge-2">Early 2027</span>
-          <h3 class="title-6 heading-on-light">Family Literacy Program</h3>
-          <p class="body-m body-on-light">The pilot of our NYC Family Literacy Program for kids and parents.</p>
-        </li>
       </ul>
-      <div class="notice card pad-24 flex-row flex-wrap flex-align-center flex-justify-between gap-20">
-        <p class="body-m body-on-light"><strong class="heading-on-light">Hosting a drive or fundraiser for us?</strong> Tell us about it and we'll help spread the word.</p>
-        <a class="btn-outline" href="contact.html?topic=event">Share your event</a>
-      </div>
     </section>
 
     <!-- ==================== PAST EVENTS ==================== -->
     <section class="bg-light-2 boxed-l pad-tb-128 flex-column gap-40">
       <div class="flex-column gap-16 narrow-head">
-        <p class="sub-title subtitle-on-light">Recently</p>
-        <h2 class="title-3 heading-on-light">Moments we're proud of.</h2>
+        <p class="sub-title subtitle-on-light">Recent events</p>
+        <h2 class="title-3 heading-on-light">Past moments we're proud of.</h2>
       </div>
       <ul class="story-grid-3" role="list">
         <li class="event-card flex-column gap-12">
@@ -146,13 +135,26 @@
     <!-- ==================== CTA ==================== -->
     <section class="bg-light-1 boxed-l pad-tb-96">
       <div class="cta-card rounded-l bg-light-2 pad-64 flex-column flex-align-center text-center gap-24">
-        <p class="sub-title subtitle-on-light">Can't make it?</p>
-        <h2 class="title-3 heading-on-light cta-title">You can still be part of the next one.</h2>
-        <p class="body-l body-on-light cta-text">A gift today helps us plan the next food day, reading party and holiday delivery.</p>
-        <div class="flex-row flex-wrap flex-align-center flex-justify-center gap-24">
-          <a class="btn-solid" href="donate.html">Make a donation <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="text-link link-on-light arrow-link" href="get-involved.html#volunteer">Sign up to volunteer</a>
-        </div>
+        <p class="sub-title subtitle-on-light">Missed an event?</p>
+        <h2 class="title-3 heading-on-light cta-title">Be part of the next one!</h2>
+        <p class="body-l body-on-light cta-text">Sign up for our newsletter (and follow us on social media) to be the first to know about our upcoming events.</p>
+        <form class="news-form cta-news-form" action="#">
+          <label class="sr-only" for="events-news-email">Email address</label>
+          <input class="news-input" type="email" id="events-news-email" name="email" placeholder="Your email address" autocomplete="email" required>
+          <button class="btn-solid" type="submit">Sign me up</button>
+        </form>
+        <ul class="social-list social-list-light flex-row gap-12" role="list">
+          <li>
+            <a class="social-link" href="https://www.instagram.com/grandmasloveinc/" aria-label="Grandma's Love, Inc. on Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social-link" href="https://www.facebook.com/grandmasloveinc/" aria-label="Grandma's Love, Inc. on Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V11H7v4h3v6h4v-6h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
 
