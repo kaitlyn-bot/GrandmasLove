@@ -1522,7 +1522,7 @@ a:hover > .btn-icon, button:hover > .btn-icon { transform: translateX(3px); }
 .season-grid {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--size-20);
 }
 .season-card { transition: transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) ease; }
@@ -1575,7 +1575,7 @@ a:hover > .btn-icon, button:hover > .btn-icon { transform: translateX(3px); }
 /* Inner pages: responsive */
 @media (max-width: 1240px) {
   .nav-list { gap: var(--size-24); }
-  .season-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .season-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 1100px) {
   .value-grid, .partner-type-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1630,3 +1630,8 @@ a:hover > .btn-icon, button:hover > .btn-icon { transform: translateX(3px); }
 @media (max-width: 640px) {
   .about-hero-bg { object-position: 20% 90%; } /* narrow crop: keep Theresa (left) and the kids in view */
 }
+
+/* Newsletter sign-up inside a light CTA card (Events page) */
+.cta-news-form { width: 100%; border: var(--line-1) solid #2D141833; }
+.social-list-light .social-link { color: var(--primary-dark-1); border-color: #2D141833; }
+.social-list-light .social-link:hover { color: var(--primary-light-1); }
