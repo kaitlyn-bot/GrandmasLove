@@ -568,7 +568,7 @@ a:hover > .btn-icon, button:hover > .btn-icon { transform: translateX(3px); }
     linear-gradient(90deg, var(--overlay-dark) 0%, var(--overlay-dark-mid) 45%, var(--overlay-dark-soft) 75%),
     linear-gradient(0deg, var(--overlay-dark) 0%, var(--overlay-dark-soft) 55%);
 }
-.hero-content { max-width: 44rem; }
+.hero-content { max-width: 50rem; } /* wide enough that the headline stays on 3 lines with room to spare */
 .hero-content h1 { letter-spacing: -0.015em; font-size: clamp(2.5rem, 1.55rem + 4.2vw, 4.25rem); } /* 40 > 68, smaller than title-1 so the longer headline fits */
 .hero-eyebrow { align-self: flex-start; }
 .hero-lead { max-width: 36rem; }
@@ -628,7 +628,7 @@ a:hover > .btn-icon, button:hover > .btn-icon { transform: translateX(3px); }
 }
 
 /* ---------- Impact band ---------- */
-.impact-title { max-width: 18ch; }
+.impact-title { max-width: 30ch; text-wrap: balance; }
 .impact-text { max-width: 44rem; }
 .stats-grid {
   list-style: none;
