@@ -1443,7 +1443,7 @@ a:hover > .btn-icon, button:hover > .btn-icon { transform: translateX(3px); }
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--size-16);
 }
-.feature-copy .btn-outline { align-self: flex-start; }
+.feature-copy .btn-outline, .feature-copy .btn-solid { align-self: flex-start; }
 
 /* Forms */
 .form-split {
@@ -1629,6 +1629,32 @@ a:hover > .btn-icon, button:hover > .btn-icon { transform: translateX(3px); }
 .about-hero-bg { object-position: center 90%; }
 @media (max-width: 640px) {
   .about-hero-bg { object-position: 20% 90%; } /* narrow crop: keep Theresa (left) and the kids in view */
+}
+
+/* Programs: Educate section with book machines merged in */
+.educate-section { display: flex; flex-direction: column; row-gap: var(--size-96); }
+.educate-media { min-width: 0; }
+.educate-media .machines-media .pillar-tag { position: absolute; top: var(--size-20); left: var(--size-20); }
+.educate-how { padding-top: var(--size-64); border-top: var(--line-1) solid #2D14181F; }
+
+/* Community: scrolling recent-donor tiles in the thank-you band */
+.donor-marquee {
+  align-self: stretch;
+  overflow: hidden;
+  margin-top: var(--size-16);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.donor-track { display: flex; gap: var(--size-20); width: max-content; animation: donor-scroll 28s linear infinite; }
+.donor-marquee:hover .donor-track { animation-play-state: paused; }
+.donor-list { list-style: none; display: flex; gap: var(--size-20); }
+.donor-tile { min-height: 7rem; flex: 0 0 15rem; }
+@keyframes donor-scroll { to { transform: translateX(calc(-50% - (var(--size-20) / 2))); } }
+@media (prefers-reduced-motion: reduce) {
+  .donor-marquee { -webkit-mask-image: none; mask-image: none; }
+  .donor-track { animation: none; width: auto; justify-content: center; }
+  .donor-list { flex-wrap: wrap; justify-content: center; }
+  .donor-list[aria-hidden="true"] { display: none; }
 }
 
 /* Newsletter sign-up inside a light CTA card (Events page) */
