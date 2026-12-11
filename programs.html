@@ -31,7 +31,6 @@
         <ul class="nav-list">
           <li><a class="nav-link" href="about.html">About</a></li>
           <li><a class="nav-link" href="programs.html" aria-current="page">Programs</a></li>
-          <li><a class="nav-link" href="book-vending-machines.html">Book machines</a></li>
           <li><a class="nav-link" href="community-of-love.html">Community</a></li>
           <li><a class="nav-link" href="events.html">Events</a></li>
           <li><a class="nav-link" href="get-involved.html">Get involved</a></li>
@@ -85,15 +84,30 @@
       </div>
     </section>
 
-    <section id="educate" class="bg-light-2 boxed-l pad-tb-128">
+    <section id="educate" class="educate-section bg-light-2 boxed-l pad-tb-128">
       <div class="feature feature-reverse">
-        <figure class="feature-media">
-          <img class="rounded-l" src="images/program-educate.jpg" width="1400" height="1120" loading="lazy" alt="A table covered in a blue cloth holds stacks of Madeline books, small French flags and treats for a reading event.">
-          <span class="pillar-tag badge-3">02 &#183; Educate</span>
-        </figure>
+        <div class="educate-media flex-column gap-24">
+          <div class="machines-media">
+            <img class="machines-photo-main rounded-l shadow-m" src="images/machines-hero.jpg" width="2400" height="1200" loading="lazy"
+                 alt="Young students gather around a new free book vending machine in a school hallway as teachers look on.">
+            <img class="machines-photo-small rounded-m shadow-m" src="images/book-machine.jpg" width="1000" height="1333" loading="lazy"
+                 alt="A colorful book vending machine filled with children's books, decorated with a red ribbon on opening day.">
+            <span class="pillar-tag badge-3">02 &#183; Educate</span>
+          </div>
+          <div class="shelf card pad-24 flex-column gap-16">
+            <div class="flex-row flex-align-center flex-justify-between gap-16">
+              <span class="title-6 heading-on-light">From 1 machine in 2022 to 10 today</span>
+              <span class="badge-2">Growing</span>
+            </div>
+            <div class="shelf-books" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
         <div class="feature-copy flex-column gap-24">
           <p class="sub-title subtitle-on-light">Educate</p>
-          <h2 class="title-3 heading-on-light">Books that become a child's own.</h2>
+          <h2 class="title-3 heading-on-light">A vending machine where every book is free.</h2>
           <p class="body-l body-on-light">Literacy has been part of our mission from day one. We help children build home libraries and fall in love with reading.</p>
           <ul class="check-list flex-column gap-12" role="list">
             <li class="body-m body-on-light">Free book vending machines in schools, hospitals and clinics</li>
@@ -102,8 +116,21 @@
             <li class="body-m body-on-light">Book donations to pediatric hospital units and Pre-K programs</li>
             <li class="body-m body-on-light">The NYC Family Literacy Program, piloting in early 2027</li>
           </ul>
-          <a class="text-link link-on-light arrow-link" href="book-vending-machines.html">See how the book machines work</a>
+          <a class="text-link link-on-light arrow-link" href="#how-it-works">See how the book machines work</a>
         </div>
+      </div>
+
+      <!-- How the book machines work (part of Educate) -->
+      <div id="how-it-works" class="educate-how flex-column gap-32">
+        <div class="flex-column gap-12">
+          <p class="sub-title subtitle-on-light">How the book machines work</p>
+          <h3 class="title-4 heading-on-light">A token and a book to keep.</h3>
+        </div>
+        <ol class="steps steps-light" role="list">
+          <li class="step card pad-32 flex-column gap-12"><span class="step-num title-5" aria-hidden="true">1</span><h4 class="title-5 heading-on-light">We place a machine</h4><p class="body-m body-on-light">Through partnerships and sponsors, we bring machines to schools, hospitals and pediatric care settings.</p></li>
+          <li class="step card pad-32 flex-column gap-12"><span class="step-num title-5" aria-hidden="true">2</span><h4 class="title-5 heading-on-light">A child picks a book</h4><p class="body-m body-on-light">Kids use a token to choose any book they like at no cost. It's theirs to take home.</p></li>
+          <li class="step card pad-32 flex-column gap-12"><span class="step-num title-5" aria-hidden="true">3</span><h4 class="title-5 heading-on-light">We keep it stocked</h4><p class="body-m body-on-light">Schools refill their own machines, and we coordinate new books for machines in hospitals and healthcare settings.</p></li>
+        </ol>
       </div>
     </section>
 
@@ -116,13 +143,12 @@
         <div class="feature-copy flex-column gap-24">
           <p class="sub-title subtitle-on-light">Uplift</p>
           <h2 class="title-3 heading-on-light">The extras that help a family get through.</h2>
-          <p class="body-l body-on-light">Families facing food insecurity often face other challenges too. Whenever resources allow, we step in with the essentials.</p>
+          <p class="body-l body-on-light">Families facing food insecurity often face other challenges too. Whenever resources allow we offer our school partnerships additional support through:</p>
           <ul class="check-list flex-column gap-12" role="list">
             <li class="body-m body-on-light">Winter coats and clothing</li>
             <li class="body-m body-on-light">Back-to-school supplies and educational materials</li>
-            <li class="body-m body-on-light">Beds and household essentials, like our giveaway with Ashley Furniture</li>
+            <li class="body-m body-on-light">Beds, like our partnership with Ashley Furniture</li>
             <li class="body-m body-on-light">Holiday gifts and seasonal help</li>
-            <li class="body-m body-on-light">Emergency assistance for families in a tough spot</li>
           </ul>
           <a class="text-link link-on-light arrow-link" href="get-involved.html#items">Donate coats, supplies or gifts</a>
         </div>
@@ -188,7 +214,7 @@
   <footer class="site-footer bg-dark-1 body-on-dark">
     <div class="footer-cta boxed-l pad-tb-80">
       <div class="footer-cta-inner flex-row flex-wrap flex-align-center flex-justify-between gap-32">
-        <h2 class="title-3 heading-on-dark footer-cta-title">Be the reason a kid has breakfast on Saturday.</h2>
+        <h2 class="title-3 heading-on-dark footer-cta-title">Be the reason a child never has to worry about their next meal.</h2>
         <a class="btn-solid" href="donate.html">
           Make a donation
           <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -234,7 +260,6 @@
               <li><a class="text-link link-on-dark" href="index.html">Home</a></li>
               <li><a class="text-link link-on-dark" href="about.html">About</a></li>
               <li><a class="text-link link-on-dark" href="programs.html">Programs</a></li>
-              <li><a class="text-link link-on-dark" href="book-vending-machines.html">Book machines</a></li>
               <li><a class="text-link link-on-dark" href="community-of-love.html">Community</a></li>
               <li><a class="text-link link-on-dark" href="events.html">Events</a></li>
               <li><a class="text-link link-on-dark" href="get-involved.html">Get involved</a></li>
